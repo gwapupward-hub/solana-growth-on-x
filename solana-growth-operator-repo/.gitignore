@@ -1,0 +1,46 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python (in case of future eval scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Node (in case of future tooling)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build / packaging artifacts
+dist/
+build/
+*.skill.tmp
+
+# Local working files / scratch
+scratch/
+tmp/
+*.local.md
+.env
+.env.local
+
+# Eval workspaces (skill-creator output)
+*-workspace/
+iteration-*/
+benchmark.json
+benchmark.md

@@ -1,0 +1,87 @@
+{
+  "name": "solana-growth-operator",
+  "display_name": "Solana Growth Operator",
+  "version": "1.0.0",
+  "description": "Full-time Solana CT growth operator, meme strategist, and narrative analyst. Generate viral tweets, threads, replies, and memes; track ecosystem narratives; audit engagement; produce daily content packs and weekly Solana briefs.",
+  "author": {
+    "name": "Papi Gwap",
+    "handle": "@_GwapSpot",
+    "github": "gwapupward-hub"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/gwapupward-hub/solana-growth-operator",
+  "homepage": "https://github.com/gwapupward-hub/solana-growth-operator",
+  "entry": "skill/SKILL.md",
+  "tags": [
+    "solana",
+    "crypto",
+    "twitter",
+    "x",
+    "ct",
+    "crypto-twitter",
+    "memes",
+    "growth",
+    "social-media",
+    "content",
+    "narrative",
+    "memecoins",
+    "pump-fun",
+    "ai-agents",
+    "defi",
+    "founder",
+    "builder"
+  ],
+  "categories": [
+    "growth",
+    "marketing",
+    "content-creation",
+    "crypto",
+    "social"
+  ],
+  "commands": [
+    "/find-alpha",
+    "/find-memes",
+    "/analyze-tweet",
+    "/generate-viral-post",
+    "/generate-thread",
+    "/generate-replies",
+    "/generate-meme",
+    "/trending-now",
+    "/solana-news",
+    "/growth-strategy",
+    "/engagement-audit",
+    "/narrative-tracker",
+    "/daily-content-pack",
+    "/weekly-solana-brief"
+  ],
+  "compatibility": {
+    "claude": ">=4.0",
+    "openclaw": ">=1.0",
+    "clawhub": ">=1.0"
+  },
+  "plugin_compatibility": [
+    "universal-company-operator-plugin"
+  ],
+  "routes": {
+    "/run growth": "/growth-strategy"
+  },
+  "mcp_support": {
+    "ready": true,
+    "preferred_servers": [
+      "x-twitter",
+      "helius",
+      "pump-fun"
+    ]
+  },
+  "permissions": {
+    "web_search": "preferred",
+    "filesystem": "none",
+    "external_actions": "none"
+  },
+  "safety": {
+    "financial_advice": false,
+    "produces_executable_code": false,
+    "user_content_only": true,
+    "approval_required_for": ["publishing", "posting", "dms"]
+  }
+}
